@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div id="auth-section" class="auth-container">
+            <div class="auth-form">
+                <h1>Todo App</h1>
+                <div class="form-toggle">
+                    <button id="login-tab" class="tab-button active">Connexion</button>
+                    <button id="register-tab" class="tab-button">Inscription</button>
+                </div>
+                
+                <form id="login-form" class="form-content">
+                    <div class="input-group">
+                        <input type="email" id="login-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="login-password" placeholder="Mot de passe" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Se connecter</button>
+                </form>
+                
+                <form id="register-form" class="form-content hidden">
+                    <div class="input-group">
+                        <input type="text" id="register-name" placeholder="Nom complet" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="register-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="register-password" placeholder="Mot de passe" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="register-confirm" placeholder="Confirmer le mot de passe" required>
+                    </div>
+                    <button type="submit" class="btn-primary">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="app-section" class="app-container hidden">
+            <header class="app-header">
+                <h1>Mes Tâches</h1>
+                <div class="user-info">
+                    <span id="user-name"></span>
+                    <button id="logout-btn" class="btn-secondary">Déconnexion</button>
+                </div>
+            </header>
+
+            <div class="todo-form">
+                <form id="add-todo-form">
+                    <div class="input-group">
+                        <input type="text" id="todo-input" placeholder="Ajouter une nouvelle tâche..." required>
+                        <button type="submit" class="btn-add">+</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="filter-tabs">
+                <button id="all-filter" class="filter-btn active">Toutes</button>
+                <button id="active-filter" class="filter-btn">Actives</button>
+                <button id="completed-filter" class="filter-btn">Terminées</button>
+            </div>
+
+            <div class="todo-list">
+                <ul id="todos-list"></ul>
+            </div>
+
+            <div class="todo-stats">
+                <span id="todo-count">0 tâches</span>
+                <button id="clear-completed" class="btn-clear">Supprimer les terminées</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
